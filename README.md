@@ -1,6 +1,6 @@
 ## Olá! Eu sou o Cadu 👋
 
-Sou um desenvolvedor apaixonado por tecnologia, automação e resolução de problemas complexos. Com uma transição de carreira da Educação para a área de Tecnologia, construí uma base sólida, formando-me em **Sistemas de Computação pela UFF** e **Engenharia de Software pela Estácio**. No próximo ano, iniciarei minha graduação em **Engenharia Elétrica** para aprofundar ainda mais meus conhecimentos na integração entre software e hardware.
+Sou um desenvolvedor apaixonado por tecnologia, automação e resolução de problemas complexos. Com uma transição de carreira da Educação para a área de Tecnologia, construí uma base sólida, formando-me em **Sistemas de Computação pela UFF** e **Engenharia de Software pela Estácio**, além de possuir experiência com **Engenharia Elétrica** na construção de sistemas embarcados com microcontroladores e microcomputadores.
 
 Tenho forte interesse e experiência em desenvolvimento backend, automação e sistemas embarcados. Meu foco de trabalho e estudo abrange programação em **C, C++, Java** e **SQL**, assim como **Python, PHP, HTML, CSS** e **JavaScritpt**, além do desenvolvimento em microcontroladores, microcomputadores, arquitetura de servidores, criação de sites e processamento de dados. Minha vivência anterior na área educacional me proporcionou excelentes habilidades de comunicação, didática e trabalho em equipe, características que aplico ativamente nos meus projetos de TI.
 
